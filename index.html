@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Girl Bar | Premium Beauty & Lifestyle Experience in Lahore</title>
+<meta name="description" content="The Girl Bar is a premium beauty and lifestyle destination in Gulberg 2, Lahore. Discover a refined, appointment-based experience designed around comfort, confidence and effortless style. Rated 4.3★ from 636+ guests.">
+<meta name="keywords" content="The Girl Bar Lahore, beauty in Gulberg Lahore, Gulberg 2 Lahore, beauty experience Lahore, The Girl Bar Gulberg">
+<link rel="canonical" href="https://www.thegirlbar.example/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="business.business">
+<meta property="og:title" content="The Girl Bar | Premium Beauty & Lifestyle Experience in Lahore">
+<meta property="og:description" content="A premium, appointment-based beauty and lifestyle destination in Gulberg 2, Lahore. Where beauty meets confidence.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:url" content="https://www.thegirlbar.example/">
+<meta property="og:locale" content="en_PK">
+<meta property="og:site_name" content="The Girl Bar">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Girl Bar | Premium Beauty & Lifestyle Experience in Lahore">
+<meta name="twitter:description" content="A premium, appointment-based beauty and lifestyle destination in Gulberg 2, Lahore.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Lucide Icons -->
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+<style>
+/* =========================================================
+   THE GIRL BAR — Premium Website Stylesheet
+   Dark Luxury + Feminine Editorial design system
+   ========================================================= */
+
+/* ---------- Design Tokens ---------- */
+:root{
+  --black-deep:#0B0B0D;
+  --black-soft:#151518;
+  --black-soft-2:#1B1B1F;
+  --gold-champagne:#D6B56A;
+  --gold-warm:#B89245;
+  --ivory:#F7F3ED;
+  --beige-soft:#E9DED0;
+  --gray-warm:#A9A19A;
+  --rose-muted:#B88C91;
+
+  --font-display: 'Playfair Display', 'Georgia', serif;
+  --font-body: 'Manrope', 'Inter', -apple-system, sans-serif;
+
+  --container-max: 1320px;
+  --gutter: clamp(20px, 5vw, 80px);
+
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 24px;
+
+  --ease-lux: cubic-bezier(.22,.61,.36,1);
+  --dur-fast: .35s;
+  --dur-med: .7s;
+  --dur-slow: 1.2s;
+
+  --shadow-card: 0 20px 60px -20px rgba(0,0,0,.55);
+  --shadow-gold-glow: 0 0 40px rgba(214,181,106,.18);
+}
+
+/* ---------- Reset ---------- */
+*, *::before, *::after{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; }
+@media (prefers-reduced-motion: reduce){
+  html{ scroll-behavior:auto; }
+  *, *::before, *::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+    scroll-behavior:auto !important;
+  }
+}
+body{
+  background:var(--black-deep);
+  color:var(--ivory);
+  font-family:var(--font-body);
+  font-weight:400;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+button{ font-family:inherit; cursor:pointer; border:none; background:none; color:inherit; }
+ul{ list-style:none; }
+h1,h2,h3,h4{ font-family:var(--font-display); font-weight:600; line-height:1.15; letter-spacing:.005em; }
+.container{ max-width:var(--container-max); margin-inline:auto; padding-inline:var(--gutter); }
+
+/* Visible focus states for accessibility */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible{
+  outline:2px solid var(--gold-champagne);
+  outline-offset:4px;
+  border-radius:2px;
+}
+.skip-link{
+  position:absolute; left:-9999px; top:0; z-index:999;
+  background:var(--gold-champagne); color:var(--black-deep);
+  padding:12px 20px; font-weight:700;
+}
+.skip-link:focus{ left:16px; top:16px; }
+
+/* ---------- Utility ---------- */
+.eyebrow{
+  display:inline-flex; align-items:center; gap:12px;
+  font-size:.72rem; letter-spacing:.32em; text-transform:uppercase;
+  color:var(--gold-champagne); font-weight:600; margin-bottom:18px;
+}
+.eyebrow::before{
+  content:''; width:28px; height:1px; background:var(--gold-champagne);
+}
+.section-heading{
+  font-size:clamp(2rem, 4vw, 3.4rem);
+  color:var(--ivory);
+  margin-bottom:20px;
+}
+.section-heading em{
+  font-style:italic; color:var(--gold-champagne);
+}
+.section-sub{
+  color:var(--gray-warm);
+  font-size:1.05rem;
+  max-width:560px;
+  line-height:1.75;
+}
+.section-pad{ padding-block:clamp(80px,10vw,150px); }
+.center{ text-align:center; margin-inline:auto; }
+
+.btn{
+  display:inline-flex; align-items:center; gap:10px;
+  padding:16px 34px;
+  font-size:.85rem; letter-spacing:.14em; text-transform:uppercase; font-weight:700;
+  border-radius:2px;
+  position:relative; overflow:hidden;
+  transition:color var(--dur-fast) var(--ease-lux), border-color var(--dur-fast) var(--ease-lux), transform var(--dur-fast) var(--ease-lux);
+  white-space:nowrap;
+}
+.btn svg{ width:16px; height:16px; transition:transform var(--dur-fast) var(--ease-lux); }
+.btn-primary{
+  background:var(--gold-champagne);
+  color:var(--black-deep);
+  border:1px solid var(--gold-champagne);
+}
+.btn-primary:hover{ transform:translateY(-2px); box-shadow:var(--shadow-gold-glow); }
+.btn-primary:hover svg{ transform:translateX(4px); }
+.btn-outline{
+  background:transparent;
+  color:var(--ivory);
+  border:1px solid rgba(247,243,237,.35);
+}
+.btn-outline:hover{
+  border-color:var(--gold-champagne);
+  color:var(--gold-champagne);
+  transform:translateY(-2px);
+}
+.btn-block{ width:100%; justify-content:center; }
+
+/* Reveal-on-scroll */
+.reveal{ opacity:0; transform:translateY(36px); transition:opacity 1s var(--ease-lux), transform 1s var(--ease-lux); }
+.reveal.is-visible{ opacity:1; transform:translateY(0); }
+.reveal-scale{ opacity:0; transform:scale(.94); transition:opacity 1s var(--ease-lux), transform 1s var(--ease-lux); }
+.reveal-scale.is-visible{ opacity:1; transform:scale(1); }
+.stagger > *{ transition-delay:calc(var(--i, 0) * 90ms); }
+
+/* ---------- Preloader ---------- */
+#preloader{
+  position:fixed; inset:0; z-index:9999;
+  background:var(--black-deep);
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:22px;
+  transition:opacity .8s var(--ease-lux), visibility .8s var(--ease-lux);
+}
+#preloader.hide{ opacity:0; visibility:hidden; pointer-events:none; }
+.preloader-mark{
+  font-family:var(--font-display); font-size:clamp(1.6rem,4vw,2.4rem);
+  letter-spacing:.3em; color:var(--ivory); text-transform:uppercase;
+  opacity:0; animation:fadeInMark 1s var(--ease-lux) .1s forwards;
+}
+@keyframes fadeInMark{ to{ opacity:1; } }
+.preloader-line{
+  width:180px; height:1px; background:rgba(214,181,106,.25); position:relative; overflow:hidden;
+}
+.preloader-line::after{
+  content:''; position:absolute; left:-40%; top:0; bottom:0; width:40%;
+  background:linear-gradient(90deg, transparent, var(--gold-champagne), transparent);
+  animation:sweepGold 1.4s ease-in-out infinite;
+}
+@keyframes sweepGold{ to{ left:100%; } }
+
+/* ---------- Navigation ---------- */
+.navbar{
+  position:fixed; top:0; left:0; right:0; z-index:900;
+  padding:26px 0;
+  transition:padding var(--dur-fast) var(--ease-lux), background var(--dur-fast) var(--ease-lux), backdrop-filter var(--dur-fast) var(--ease-lux), border-color var(--dur-fast) var(--ease-lux);
+  border-bottom:1px solid transparent;
+}
+.navbar.scrolled{
+  padding:16px 0;
+  background:rgba(11,11,13,.72);
+  backdrop-filter:blur(16px) saturate(140%);
+  -webkit-backdrop-filter:blur(16px) saturate(140%);
+  border-bottom:1px solid rgba(214,181,106,.14);
+}
+.nav-inner{ display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.logo{
+  font-family:var(--font-display); font-size:1.3rem; letter-spacing:.22em;
+  text-transform:uppercase; color:var(--ivory);
+}
+.logo span{ color:var(--gold-champagne); }
+.nav-links{ display:flex; align-items:center; gap:38px; }
+.nav-links a{
+  font-size:.82rem; letter-spacing:.06em; text-transform:uppercase; font-weight:600;
+  color:var(--gray-warm); position:relative; padding-bottom:4px;
+  transition:color var(--dur-fast) var(--ease-lux);
+}
+.nav-links a::after{
+  content:''; position:absolute; left:0; right:100%; bottom:0; height:1px; background:var(--gold-champagne);
+  transition:right var(--dur-fast) var(--ease-lux);
+}
+.nav-links a:hover{ color:var(--ivory); }
+.nav-links a:hover::after{ right:0; }
+.nav-cta{ display:flex; align-items:center; gap:22px; }
+.nav-cta .btn{ padding:12px 26px; }
+
+.hamburger{
+  display:none; flex-direction:column; gap:6px; width:32px; height:22px; justify-content:center; z-index:1200;
+}
+.hamburger span{ display:block; width:100%; height:1.5px; background:var(--ivory); transition:transform var(--dur-fast) var(--ease-lux), opacity var(--dur-fast) var(--ease-lux); }
+.hamburger.active span:nth-child(1){ transform:translateY(7.5px) rotate(45deg); }
+.hamburger.active span:nth-child(2){ opacity:0; }
+.hamburger.active span:nth-child(3){ transform:translateY(-7.5px) rotate(-45deg); }
+
+.mobile-menu{
+  position:fixed; inset:0; z-index:1100;
+  background:var(--black-soft);
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:36px;
+  transform:translateY(-100%);
+  transition:transform .6s var(--ease-lux);
+}
+.mobile-menu.open{ transform:translateY(0); }
+.mobile-menu a{
+  font-family:var(--font-display); font-size:1.7rem; color:var(--ivory); letter-spacing:.02em;
+}
+.mobile-menu a:hover{ color:var(--gold-champagne); }
+.mobile-menu .btn{ margin-top:10px; }
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative; height:100svh; min-height:640px;
+  display:flex; align-items:flex-end;
+  overflow:hidden;
+  isolation:isolate;
+}
+.hero-media{ position:absolute; inset:0; z-index:-2; overflow:hidden; }
+.hero-media img{
+  width:100%; height:100%; object-fit:cover; object-position:center 30%;
+  transform:scale(1.12);
+  animation:heroZoom 16s ease-out forwards;
+}
+@keyframes heroZoom{ to{ transform:scale(1); } }
+.hero-overlay{
+  position:absolute; inset:0; z-index:-1;
+  background:
+    linear-gradient(180deg, rgba(11,11,13,.35) 0%, rgba(11,11,13,.55) 55%, rgba(11,11,13,.96) 100%),
+    linear-gradient(90deg, rgba(11,11,13,.55) 0%, rgba(11,11,13,.1) 45%);
+}
+.hero-content{ padding-bottom:clamp(70px,10vw,120px); max-width:820px; }
+.hero-label{
+  opacity:0; transform:translateY(18px); animation:heroReveal .9s var(--ease-lux) .3s forwards;
+}
+.hero-title{
+  font-size:clamp(2.6rem, 7vw, 5.6rem);
+  color:var(--ivory);
+  margin-bottom:26px;
+  opacity:0; transform:translateY(28px); animation:heroReveal .9s var(--ease-lux) .5s forwards;
+}
+.hero-title em{ font-style:italic; color:var(--gold-champagne); }
+.hero-text{
+  font-size:1.08rem; color:var(--beige-soft); max-width:520px; margin-bottom:42px; line-height:1.8;
+  opacity:0; transform:translateY(28px); animation:heroReveal .9s var(--ease-lux) .7s forwards;
+}
+.hero-actions{
+  display:flex; flex-wrap:wrap; gap:18px;
+  opacity:0; transform:translateY(28px); animation:heroReveal .9s var(--ease-lux) .9s forwards;
+}
+@keyframes heroReveal{ to{ opacity:1; transform:translateY(0); } }
+
+.scroll-indicator{
+  position:absolute; right:var(--gutter); bottom:38px; z-index:2;
+  display:flex; align-items:center; gap:10px;
+  font-size:.68rem; letter-spacing:.24em; text-transform:uppercase; color:var(--gray-warm);
+  writing-mode:vertical-rl;
+  opacity:0; animation:heroReveal .9s var(--ease-lux) 1.2s forwards;
+}
+.scroll-indicator .dash{
+  width:1px; height:44px; background:linear-gradient(var(--gold-champagne), transparent);
+  animation:dashPulse 2s ease-in-out infinite;
+}
+@keyframes dashPulse{ 0%,100%{ opacity:.4; } 50%{ opacity:1; } }
+
+/* ---------- Trust strip ---------- */
+.trust-strip{
+  background:var(--black-soft);
+  border-top:1px solid rgba(214,181,106,.14);
+  border-bottom:1px solid rgba(214,181,106,.14);
+  padding-block:56px;
+}
+.trust-grid{
+  display:grid; grid-template-columns:repeat(4,1fr);
+  text-align:center;
+}
+.trust-item{ position:relative; padding-inline:20px; }
+.trust-item:not(:last-child)::after{
+  content:''; position:absolute; right:0; top:50%; transform:translateY(-50%);
+  width:1px; height:44px; background:rgba(169,161,154,.25);
+}
+.trust-number{
+  font-family:var(--font-display); font-size:clamp(1.7rem,3vw,2.5rem); color:var(--gold-champagne);
+  margin-bottom:6px; display:block;
+}
+.trust-label{ font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; color:var(--gray-warm); }
+
+/* ---------- About ---------- */
+.about-grid{
+  display:grid; grid-template-columns:1fr 1fr; gap:clamp(30px,6vw,90px); align-items:center;
+}
+.about-media{ position:relative; border-radius:var(--radius-md); overflow:hidden; box-shadow:var(--shadow-card); }
+.about-media img{ width:100%; height:620px; object-fit:cover; transition:transform 1.2s var(--ease-lux); }
+.about-media:hover img{ transform:scale(1.05); }
+.about-media::before{
+  content:''; position:absolute; inset:14px; border:1px solid rgba(214,181,106,.5); pointer-events:none; z-index:2;
+}
+.about-copy p{ color:var(--gray-warm); margin-block:22px; font-size:1.02rem; line-height:1.85; max-width:520px; }
+
+/* ---------- Services ---------- */
+.services-grid{
+  display:grid; grid-template-columns:repeat(4,1fr); gap:24px; margin-top:60px;
+}
+.service-card{
+  position:relative; border-radius:var(--radius-md); overflow:hidden;
+  height:460px; box-shadow:var(--shadow-card);
+  transition:transform .6s var(--ease-lux);
+}
+.service-card:hover{ transform:translateY(-10px); }
+.service-card img{
+  position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+  transition:transform 1s var(--ease-lux);
+}
+.service-card:hover img{ transform:scale(1.08); }
+.service-card::before{
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(180deg, rgba(11,11,13,0) 30%, rgba(11,11,13,.95) 100%);
+  z-index:1;
+}
+.service-card::after{
+  content:''; position:absolute; inset:0; border:1px solid rgba(214,181,106,0);
+  transition:border-color var(--dur-fast) var(--ease-lux); z-index:3; pointer-events:none;
+}
+.service-card:hover::after{ border-color:rgba(214,181,106,.6); }
+.service-content{
+  position:absolute; left:0; right:0; bottom:0; padding:28px; z-index:2;
+}
+.service-tag{
+  font-size:.68rem; letter-spacing:.2em; text-transform:uppercase; color:var(--gold-champagne);
+  margin-bottom:10px; display:block;
+}
+.service-content h3{ font-size:1.35rem; color:var(--ivory); margin-bottom:10px; }
+.service-content p{ font-size:.9rem; color:var(--beige-soft); line-height:1.6; margin-bottom:16px; max-width:280px; }
+.service-link{
+  display:inline-flex; align-items:center; gap:8px;
+  font-size:.75rem; letter-spacing:.1em; text-transform:uppercase; font-weight:700; color:var(--ivory);
+  border-bottom:1px solid var(--gold-champagne); padding-bottom:4px;
+  transition:gap var(--dur-fast) var(--ease-lux), color var(--dur-fast) var(--ease-lux);
+}
+.service-card:hover .service-link{ gap:12px; color:var(--gold-champagne); }
+.service-note{
+  margin-top:34px; font-size:.85rem; color:var(--gray-warm); font-style:italic;
+}
+
+/* ---------- Signature Experience ---------- */
+.experience{
+  position:relative; min-height:640px; display:flex; align-items:center; overflow:hidden;
+}
+.experience-media{ position:absolute; inset:0; z-index:-2; }
+.experience-media img{ width:100%; height:100%; object-fit:cover; }
+.experience-media[data-parallax]{ will-change:transform; }
+.experience-overlay{
+  position:absolute; inset:0; z-index:-1;
+  background:linear-gradient(90deg, rgba(11,11,13,.94) 10%, rgba(11,11,13,.55) 60%, rgba(11,11,13,.3) 100%);
+}
+.experience-content{ max-width:600px; padding-block:clamp(70px,10vw,120px); }
+.experience-content p{ color:var(--beige-soft); font-size:1.05rem; line-height:1.85; margin-bottom:36px; }
+
+/* ---------- Why Section ---------- */
+.why-grid{
+  display:grid; grid-template-columns:repeat(3,1fr); gap:2px;
+  margin-top:60px; background:rgba(214,181,106,.14);
+}
+.why-item{
+  background:var(--black-deep); padding:44px 36px;
+  transition:background var(--dur-fast) var(--ease-lux);
+}
+.why-item:hover{ background:var(--black-soft); }
+.why-icon{
+  width:46px; height:46px; margin-bottom:22px;
+  display:flex; align-items:center; justify-content:center;
+  border:1px solid rgba(214,181,106,.4); border-radius:50%;
+  color:var(--gold-champagne);
+  transition:box-shadow var(--dur-fast) var(--ease-lux), border-color var(--dur-fast) var(--ease-lux);
+}
+.why-item:hover .why-icon{ box-shadow:var(--shadow-gold-glow); border-color:var(--gold-champagne); }
+.why-item h3{ font-size:1.15rem; color:var(--ivory); margin-bottom:10px; font-weight:600; }
+.why-item p{ font-size:.92rem; color:var(--gray-warm); line-height:1.7; }
+
+/* ---------- Gallery ---------- */
+.gallery-grid{
+  display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:200px; gap:16px; margin-top:60px;
+}
+.gallery-item{
+  position:relative; overflow:hidden; border-radius:var(--radius-sm); cursor:pointer;
+}
+.gallery-item.tall{ grid-row:span 2; }
+.gallery-item.wide{ grid-column:span 2; }
+.gallery-item img{
+  width:100%; height:100%; object-fit:cover;
+  transition:transform .9s var(--ease-lux);
+}
+.gallery-item:hover img{ transform:scale(1.1); }
+.gallery-overlay{
+  position:absolute; inset:0;
+  background:linear-gradient(180deg, rgba(11,11,13,0) 40%, rgba(11,11,13,.88) 100%);
+  display:flex; align-items:flex-end; padding:20px;
+  opacity:0; transition:opacity var(--dur-fast) var(--ease-lux);
+}
+.gallery-item:hover .gallery-overlay{ opacity:1; }
+.gallery-overlay span{
+  font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-champagne); font-weight:700;
+}
+
+/* Lightbox */
+.lightbox{
+  position:fixed; inset:0; z-index:1300; background:rgba(11,11,13,.97);
+  display:flex; align-items:center; justify-content:center;
+  opacity:0; visibility:hidden; transition:opacity .4s var(--ease-lux), visibility .4s var(--ease-lux);
+}
+.lightbox.open{ opacity:1; visibility:visible; }
+.lightbox img{ max-width:88vw; max-height:80vh; object-fit:contain; border-radius:var(--radius-sm); }
+.lightbox-caption{
+  position:absolute; bottom:40px; left:0; right:0; text-align:center;
+  color:var(--gold-champagne); letter-spacing:.14em; text-transform:uppercase; font-size:.78rem; font-weight:700;
+}
+.lightbox-close, .lightbox-prev, .lightbox-next{
+  position:absolute; color:var(--ivory); width:48px; height:48px;
+  display:flex; align-items:center; justify-content:center;
+  border:1px solid rgba(247,243,237,.25); border-radius:50%;
+  transition:border-color var(--dur-fast) var(--ease-lux), color var(--dur-fast) var(--ease-lux);
+}
+.lightbox-close:hover, .lightbox-prev:hover, .lightbox-next:hover{ border-color:var(--gold-champagne); color:var(--gold-champagne); }
+.lightbox-close{ top:28px; right:28px; }
+.lightbox-prev{ left:28px; top:50%; transform:translateY(-50%); }
+.lightbox-next{ right:28px; top:50%; transform:translateY(-50%); }
+
+/* ---------- Reviews ---------- */
+.reviews-head{ display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:30px; }
+.rating-block{ display:flex; align-items:center; gap:20px; }
+.rating-score{ font-family:var(--font-display); font-size:3.2rem; color:var(--gold-champagne); }
+.rating-stars{ color:var(--gold-champagne); display:flex; gap:4px; margin-bottom:6px; }
+.rating-count{ color:var(--gray-warm); font-size:.85rem; letter-spacing:.05em; }
+
+.review-track{
+  display:flex; gap:24px; margin-top:56px; overflow-x:auto; scroll-snap-type:x mandatory;
+  padding-bottom:12px; scrollbar-width:none;
+}
+.review-track::-webkit-scrollbar{ display:none; }
+.review-card{
+  scroll-snap-align:start;
+  min-width:min(380px, 84vw); background:var(--black-soft); border:1px solid rgba(214,181,106,.14);
+  border-radius:var(--radius-md); padding:34px; flex-shrink:0;
+  display:flex; flex-direction:column; gap:18px;
+}
+.review-card .stars{ color:var(--gold-champagne); font-size:.85rem; letter-spacing:2px; }
+.review-card p{ color:var(--beige-soft); line-height:1.75; font-size:.98rem; flex-grow:1; }
+.review-placeholder-badge{
+  font-size:.65rem; letter-spacing:.12em; text-transform:uppercase; color:var(--gray-warm);
+  border-top:1px solid rgba(169,161,154,.2); padding-top:14px;
+}
+.review-name{ font-weight:700; color:var(--ivory); font-size:.92rem; }
+.reviews-cta{ margin-top:50px; }
+
+/* ---------- Instagram ---------- */
+.insta-grid{
+  display:grid; grid-template-columns:repeat(6,1fr); gap:10px; margin-top:50px;
+}
+.insta-item{ position:relative; aspect-ratio:1; overflow:hidden; border-radius:var(--radius-sm); }
+.insta-item img{ width:100%; height:100%; object-fit:cover; transition:transform .7s var(--ease-lux), opacity .3s; }
+.insta-item:hover img{ transform:scale(1.1); }
+.insta-item::after{
+  content:''; position:absolute; inset:0; background:rgba(214,181,106,0);
+  transition:background var(--dur-fast) var(--ease-lux);
+}
+.insta-item:hover::after{ background:rgba(214,181,106,.16); }
+.insta-handle{ margin-top:26px; font-size:1.05rem; color:var(--gold-champagne); letter-spacing:.03em; }
+
+/* ---------- Appointment CTA ---------- */
+.appointment-cta{
+  position:relative; text-align:center; overflow:hidden;
+  padding-block:clamp(90px,12vw,160px);
+}
+.appointment-cta::before{
+  content:''; position:absolute; inset:0;
+  background:radial-gradient(ellipse at center, rgba(214,181,106,.14) 0%, rgba(11,11,13,0) 65%);
+  z-index:0;
+}
+.appointment-cta > *{ position:relative; z-index:1; }
+.appointment-cta p{ color:var(--gray-warm); font-size:1.05rem; margin-block:24px 44px; }
+.appointment-actions{ display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+
+/* ---------- Contact ---------- */
+.contact-grid{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(30px,6vw,80px); }
+.contact-info-list{ margin-top:34px; display:flex; flex-direction:column; gap:26px; }
+.contact-info-item{ display:flex; gap:18px; align-items:flex-start; }
+.contact-info-item .icon-wrap{
+  width:42px; height:42px; flex-shrink:0; border:1px solid rgba(214,181,106,.4); border-radius:50%;
+  display:flex; align-items:center; justify-content:center; color:var(--gold-champagne);
+}
+.contact-info-item h4{ font-size:.98rem; color:var(--ivory); margin-bottom:4px; font-family:var(--font-body); font-weight:700; letter-spacing:.02em; }
+.contact-info-item p, .contact-info-item a{ color:var(--gray-warm); font-size:.95rem; line-height:1.6; }
+.contact-info-item a:hover{ color:var(--gold-champagne); }
+
+.map-frame{
+  position:relative; border-radius:var(--radius-md); overflow:hidden; height:100%; min-height:380px;
+  border:1px solid rgba(214,181,106,.16);
+}
+.map-frame iframe{ width:100%; height:100%; min-height:380px; border:0; filter:grayscale(.3) contrast(1.1); }
+.map-fallback{
+  height:100%; min-height:380px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:20px;
+  background:var(--black-soft); text-align:center; padding:40px;
+}
+.map-fallback p{ color:var(--gray-warm); max-width:280px; }
+
+.appointment-form{ margin-top:34px; display:flex; flex-direction:column; gap:18px; }
+.form-row{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.form-field{ display:flex; flex-direction:column; gap:8px; }
+.form-field label{ font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; color:var(--gray-warm); }
+.form-field input, .form-field textarea{
+  background:var(--black-soft); border:1px solid rgba(169,161,154,.25); border-radius:var(--radius-sm);
+  padding:14px 16px; color:var(--ivory); font-family:var(--font-body); font-size:.95rem;
+  transition:border-color var(--dur-fast) var(--ease-lux);
+}
+.form-field input:focus, .form-field textarea:focus{ border-color:var(--gold-champagne); outline:none; }
+.form-field textarea{ resize:vertical; min-height:100px; }
+.form-note{ font-size:.78rem; color:var(--gray-warm); font-style:italic; }
+.form-status{ font-size:.88rem; color:var(--gold-champagne); min-height:1.2em; }
+
+/* ---------- Footer ---------- */
+.site-footer{ background:var(--black-soft); border-top:1px solid rgba(214,181,106,.14); padding-top:80px; }
+.footer-top{
+  display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:50px; padding-bottom:60px;
+}
+.footer-logo{ font-family:var(--font-display); font-size:1.6rem; letter-spacing:.2em; text-transform:uppercase; margin-bottom:16px; }
+.footer-logo span{ color:var(--gold-champagne); }
+.footer-tagline{ color:var(--gray-warm); font-style:italic; max-width:280px; line-height:1.7; }
+.footer-col h4{ font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-champagne); margin-bottom:20px; }
+.footer-col ul{ display:flex; flex-direction:column; gap:14px; }
+.footer-col a, .footer-col p{ color:var(--gray-warm); font-size:.92rem; }
+.footer-col a:hover{ color:var(--ivory); }
+.footer-social{
+  display:inline-flex; align-items:center; justify-content:center; width:40px; height:40px;
+  border:1px solid rgba(214,181,106,.3); border-radius:50%; margin-top:6px;
+  transition:border-color var(--dur-fast) var(--ease-lux), color var(--dur-fast) var(--ease-lux);
+}
+.footer-social:hover{ border-color:var(--gold-champagne); color:var(--gold-champagne); }
+.footer-divider{ height:1px; background:linear-gradient(90deg, transparent, rgba(214,181,106,.4), transparent); }
+.footer-bottom{
+  display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px;
+  padding-block:26px; font-size:.8rem; color:var(--gray-warm);
+}
+
+/* ---------- Image fallback (if a hosted photo fails to load) ---------- */
+.img-fallback{
+  background:linear-gradient(135deg, var(--black-soft) 0%, var(--black-soft-2) 60%, var(--gold-warm) 220%);
+  position:relative;
+}
+.img-fallback img{ opacity:0; }
+.img-fallback::after{
+  content:'THE GIRL BAR'; position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+  font-family:var(--font-display); letter-spacing:.2em; font-size:.85rem; color:rgba(214,181,106,.55);
+  text-transform:uppercase;
+}
+
+/* ---------- Custom Cursor (desktop only) ---------- */
+.cursor-dot{
+  position:fixed; width:8px; height:8px; border-radius:50%; background:var(--gold-champagne);
+  pointer-events:none; z-index:9998; transform:translate(-50%,-50%);
+  transition:opacity .3s;
+  display:none;
+}
+.cursor-ring{
+  position:fixed; width:34px; height:34px; border-radius:50%; border:1px solid rgba(214,181,106,.5);
+  pointer-events:none; z-index:9998; transform:translate(-50%,-50%);
+  transition:width .25s var(--ease-lux), height .25s var(--ease-lux), opacity .3s, border-color .25s;
+  display:none;
+}
+@media (hover:hover) and (pointer:fine){
+  .cursor-dot, .cursor-ring{ display:block; }
+}
+.cursor-ring.hovered{ width:56px; height:56px; border-color:var(--gold-champagne); }
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width:1200px){
+  .services-grid{ grid-template-columns:repeat(2,1fr); }
+  .gallery-grid{ grid-template-columns:repeat(3,1fr); }
+  .insta-grid{ grid-template-columns:repeat(3,1fr); }
+}
+@media (max-width:1024px){
+  .about-grid, .contact-grid{ grid-template-columns:1fr; }
+  .about-media img{ height:420px; }
+  .why-grid{ grid-template-columns:repeat(2,1fr); }
+  .footer-top{ grid-template-columns:1fr 1fr; }
+}
+@media (max-width:900px){
+  .nav-links, .nav-cta .btn-outline{ display:none; }
+  .hamburger{ display:flex; }
+  .trust-grid{ grid-template-columns:repeat(2,1fr); row-gap:36px; }
+  .trust-item:nth-child(2)::after{ display:none; }
+}
+@media (max-width:768px){
+  .gallery-grid{ grid-template-columns:repeat(2,1fr); grid-auto-rows:180px; }
+  .gallery-item.wide{ grid-column:span 2; }
+  .insta-grid{ grid-template-columns:repeat(3,1fr); }
+  .form-row{ grid-template-columns:1fr; }
+  .footer-top{ grid-template-columns:1fr; gap:36px; }
+  .rating-score{ font-size:2.4rem; }
+}
+@media (max-width:640px){
+  .section-pad{ padding-block:64px; }
+  .services-grid{ grid-template-columns:1fr; }
+  .service-card{ height:400px; }
+  .why-grid{ grid-template-columns:1fr; }
+  .btn{ padding:15px 26px; }
+  .hero-actions .btn, .appointment-actions .btn{ flex:1 1 auto; justify-content:center; }
+  .reviews-head{ flex-direction:column; align-items:flex-start; }
+  .lightbox-prev, .lightbox-next{ width:40px; height:40px; }
+}
+@media (max-width:480px){
+  .gallery-grid, .insta-grid{ grid-template-columns:repeat(2,1fr); }
+  .trust-grid{ grid-template-columns:1fr 1fr; }
+}
+
+</style>
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "The Girl Bar",
+  "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80",
+  "telephone": "+92-3019222205",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "17-T, Block T Gulberg 2",
+    "addressLocality": "Lahore",
+    "postalCode": "54660",
+    "addressCountry": "PK"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.3",
+    "reviewCount": "636"
+  },
+  "sameAs": ["https://www.instagram.com/thegirlbarofficial"],
+  "priceRange": "$$",
+  "paymentAccepted": "Debit Card, Credit Card, NFC Mobile Payment",
+  "isAccessibleForFree": false,
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Wheelchair-accessible restroom", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Good for kids", "value": true }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ============ PRELOADER ============ -->
+<div id="preloader" aria-hidden="true">
+  <div class="preloader-mark">The Girl Bar</div>
+  <div class="preloader-line"></div>
+</div>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">THE GIRL<span>.</span>BAR</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#experience">Experience</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:03019222205" class="btn btn-outline">Call Now</a>
+      <a href="#appointment" class="btn btn-primary">
+        Book Appointment
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#experience">Experience</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#visit">Visit Us</a>
+  <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+</nav>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1920&q=80"
+           alt="Elegant beauty portrait in warm, luxurious lighting representing The Girl Bar's premium atmosphere"
+           onerror="this.parentElement.classList.add('img-fallback')">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="eyebrow hero-label">Welcome to The Girl Bar</p>
+      <h1 class="hero-title">Where Beauty<br>Meets <em>Confidence</em></h1>
+      <p class="hero-text">Tucked into Gulberg 2, The Girl Bar is a premium destination for beauty, style and self-care — a refined space where every visit is unhurried, personal and designed to leave you feeling effortlessly yourself.</p>
+      <div class="hero-actions">
+        <a href="#appointment" class="btn btn-primary">
+          Book an Appointment
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#services" class="btn btn-outline">Explore Services</a>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">
+      <span class="dash"></span>
+      Scroll to Explore
+    </div>
+  </section>
+
+  <!-- ============ TRUST STRIP ============ -->
+  <section class="trust-strip" aria-label="The Girl Bar at a glance">
+    <div class="container trust-grid">
+      <div class="trust-item reveal">
+        <span class="trust-number" data-count="4.3">0</span>
+        <span class="trust-label">Google Rating</span>
+      </div>
+      <div class="trust-item reveal">
+        <span class="trust-number" data-count="636" data-suffix="+">0</span>
+        <span class="trust-label">Customer Reviews</span>
+      </div>
+      <div class="trust-item reveal">
+        <span class="trust-number">Gulberg 2</span>
+        <span class="trust-label">Lahore Location</span>
+      </div>
+      <div class="trust-item reveal">
+        <span class="trust-number">Premium</span>
+        <span class="trust-label">Beauty &amp; Lifestyle</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section-pad" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal-scale">
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1200&q=80"
+             alt="Elegant, softly lit interior of The Girl Bar beauty studio"
+             loading="lazy" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+      <div class="about-copy reveal">
+        <p class="eyebrow">The Girl Bar</p>
+        <h2 class="section-heading">A Space Designed<br>Around <em>You</em></h2>
+        <p>Every detail at The Girl Bar is considered — from the warmth of the lighting to the quiet, unhurried pace of each appointment. It's a space built for comfort first, where beauty is treated as an experience rather than a transaction.</p>
+        <p>Set in the heart of Gulberg 2, the studio welcomes guests into an atmosphere that feels both indulgent and personal — thoughtful service, careful attention, and a setting that puts you at ease from the moment you arrive.</p>
+        <a href="#experience" class="btn btn-outline">Discover The Experience</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section-pad" id="services" style="background:var(--black-soft);">
+    <div class="container">
+      <p class="eyebrow">What We Offer</p>
+      <h2 class="section-heading">Explore Our <em>Services</em></h2>
+      <p class="section-sub">A beauty experience designed to make you feel confident, refreshed, and effortlessly you.</p>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80"
+               alt="Beauty service detail representing The Girl Bar's beauty category" loading="lazy"
+               onerror="this.parentElement.classList.add('img-fallback')">
+          <div class="service-content">
+            <span class="service-tag">Category</span>
+            <h3>Beauty</h3>
+            <p>Refined beauty services tailored to enhance your natural features. Editable content — final menu to be confirmed.</p>
+            <a href="#appointment" class="service-link">Book Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80"
+               alt="Styling service detail representing The Girl Bar's styling category" loading="lazy"
+               onerror="this.parentElement.classList.add('img-fallback')">
+          <div class="service-content">
+            <span class="service-tag">Category</span>
+            <h3>Styling</h3>
+            <p>Personalised styling designed around your look and occasion. Editable content — final menu to be confirmed.</p>
+            <a href="#appointment" class="service-link">Book Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80"
+               alt="Self-care service detail representing The Girl Bar's self-care category" loading="lazy"
+               onerror="this.parentElement.classList.add('img-fallback')">
+          <div class="service-content">
+            <span class="service-tag">Category</span>
+            <h3>Self-Care</h3>
+            <p>Restorative treatments focused on comfort and relaxation. Editable content — final menu to be confirmed.</p>
+            <a href="#appointment" class="service-link">Book Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1519415387722-a1c3bbef716c?auto=format&fit=crop&w=800&q=80"
+               alt="Signature experience detail representing The Girl Bar's premium offering" loading="lazy"
+               onerror="this.parentElement.classList.add('img-fallback')">
+          <div class="service-content">
+            <span class="service-tag">Category</span>
+            <h3>Signature Experiences</h3>
+            <p>Our most indulgent offerings for a truly premium visit. Editable content — final menu to be confirmed.</p>
+            <a href="#appointment" class="service-link">Book Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+      </div>
+      <p class="service-note">* Service names and descriptions above are placeholder categories pending the full menu — not confirmed offerings or pricing.</p>
+    </div>
+  </section>
+
+  <!-- ============ SIGNATURE EXPERIENCE ============ -->
+  <section class="experience" id="experience">
+    <div class="experience-media">
+      <img data-parallax src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1920&q=80"
+           alt="Premium spa-like atmosphere representing the signature experience at The Girl Bar" loading="lazy"
+           onerror="this.parentElement.parentElement.classList.add('img-fallback')">
+    </div>
+    <div class="experience-overlay"></div>
+    <div class="container">
+      <div class="experience-content reveal">
+        <p class="eyebrow">The Signature Experience</p>
+        <h2 class="section-heading">More Than a Visit.<br>It's an <em>Experience.</em></h2>
+        <p>From the moment you walk in, every element is considered — comfortable surroundings, genuine personal attention, and a calm, premium atmosphere that lets you fully switch off. It's a space where beauty and confidence meet, unhurried and entirely on your terms.</p>
+        <a href="#appointment" class="btn btn-primary">
+          Book Your Experience
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY THE GIRL BAR ============ -->
+  <section class="section-pad" style="background:var(--black-soft);">
+    <div class="container">
+      <p class="eyebrow">Why The Girl Bar</p>
+      <h2 class="section-heading">Designed For Your <em>Comfort</em></h2>
+      <div class="why-grid">
+        <div class="why-item reveal">
+          <div class="why-icon"><i data-lucide="accessibility"></i></div>
+          <h3>Wheelchair Accessible</h3>
+          <p>Wheelchair-accessible restroom available on site.</p>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-icon"><i data-lucide="coffee"></i></div>
+          <h3>Refreshments</h3>
+          <p>Beverages available for guests during their visit.</p>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-icon"><i data-lucide="droplet"></i></div>
+          <h3>Comfortable Visit</h3>
+          <p>Restroom available for a comfortable, convenient stay.</p>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-icon"><i data-lucide="heart-handshake"></i></div>
+          <h3>Family Friendly</h3>
+          <p>A welcoming space that's good for kids.</p>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-icon"><i data-lucide="credit-card"></i></div>
+          <h3>Easy Payments</h3>
+          <p>Debit cards, credit cards and NFC mobile payments accepted.</p>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-icon"><i data-lucide="calendar-check"></i></div>
+          <h3>Appointment Based</h3>
+          <p>Appointments are required or recommended for your visit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="section-pad" id="gallery">
+    <div class="container">
+      <p class="eyebrow">The Studio</p>
+      <h2 class="section-heading">Inside <em>The Girl Bar</em></h2>
+      <p class="section-sub">A closer look at the atmosphere, details and textures that define the studio.</p>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item tall" data-caption="Studio Interior"><img loading="lazy" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="The Girl Bar studio interior with warm ambient lighting" onerror="this.parentElement.classList.add('img-fallback')"><div class="gallery-overlay"><span>Studio Interior</span></div></div>
+        <div class="gallery-item" data-caption="Beauty Detail"><img loading="lazy" src="https://images.unsplash.com/photo-1512207736890-6ffed4b3f3e6?auto=format&fit=crop&w=800&q=80" alt="Beauty product and vanity detail at The Girl Bar" onerror="this.parentElement.classList.add('img-fallback')"><div class="gallery-overlay"><span>Beauty Detail</span></div></div>
+        <div class="gallery-item wide" data-caption="Premium Atmosphere"><img loading="lazy" src="https://images.unsplash.com/photo-1470259078422-826894b933aa?auto=format&fit=crop&w=1200&q=80" alt="Premium salon atmosphere with soft lighting" onerror="this.parentElement.classList.add('img-fallback')"><div class="gallery-overlay"><span>Premium Atmosphere</span></div></div>
+        <div class="gallery-item" data-caption="Styling"><img loading="lazy" src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80" alt="Hair styling detail at The Girl Bar" onerror="this.parentElement.classList.add('img-fallback')"><div class="gallery-overlay"><span>Styling</span></div></div>
+        <div class="gallery-item" data-caption="Lifestyle"><img loading="lazy" src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=80" alt="Lifestyle beauty moment at The Girl Bar" onerror="this.parentElement.classList.add('img-fallback')"><div class="gallery-overlay"><span>Lifestyle</span></div></div>
+        <div class="gallery-item tall" data-caption="Elegant Textures"><img loading="lazy" src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80" alt="Elegant textures and candles inside The Girl Bar" onerror="this.parentElement.classList.add('img-fallback')"><div class="gallery-overlay"><span>Elegant Textures</span></div></div>
+        <div class="gallery-item wide" data-caption="Customer Experience"><img loading="lazy" src="https://images.unsplash.com/photo-1571875257727-256c39da42af?auto=format&fit=crop&w=1200&q=80" alt="Customer experience moment at The Girl Bar salon chair" onerror="this.parentElement.classList.add('img-fallback')"><div class="gallery-overlay"><span>Customer Experience</span></div></div>
+        <div class="gallery-item" data-caption="Beauty Detail"><img loading="lazy" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80" alt="Close-up beauty detail at The Girl Bar" onerror="this.parentElement.classList.add('img-fallback')"><div class="gallery-overlay"><span>Beauty Detail</span></div></div>
+        <div class="gallery-item" data-caption="Lahore Sophistication"><img loading="lazy" src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80" alt="Sophisticated interior styling inspired by Lahore's Gulberg 2" onerror="this.parentElement.classList.add('img-fallback')"><div class="gallery-overlay"><span>Lahore Sophistication</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer"><i data-lucide="x"></i></button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image"><i data-lucide="chevron-left"></i></button>
+    <img id="lightboxImg" src="" alt="">
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next image"><i data-lucide="chevron-right"></i></button>
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="section-pad" id="reviews" style="background:var(--black-soft);">
+    <div class="container">
+      <div class="reviews-head reveal">
+        <div>
+          <p class="eyebrow">Testimonials</p>
+          <h2 class="section-heading">Loved By Our <em>Guests</em></h2>
+        </div>
+        <div class="rating-block">
+          <div>
+            <span class="rating-score">4.3</span><span style="color:var(--gray-warm); font-size:1.1rem;">/5</span>
+            <div class="rating-stars" aria-hidden="true">★★★★☆</div>
+            <div class="rating-count">Based on 636 Google Reviews</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-track" id="reviewTrack" tabindex="0" aria-label="Customer review carousel, swipe to browse">
+        <div class="review-card">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>"Placeholder review content — actual guest reviews to be added here from verified Google Business feedback."</p>
+          <div class="review-name">Guest Review</div>
+          <div class="review-placeholder-badge">Placeholder — pending verified review text</div>
+        </div>
+        <div class="review-card">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>"Placeholder review content — actual guest reviews to be added here from verified Google Business feedback."</p>
+          <div class="review-name">Guest Review</div>
+          <div class="review-placeholder-badge">Placeholder — pending verified review text</div>
+        </div>
+        <div class="review-card">
+          <div class="stars" aria-hidden="true">★★★★☆</div>
+          <p>"Placeholder review content — actual guest reviews to be added here from verified Google Business feedback."</p>
+          <div class="review-name">Guest Review</div>
+          <div class="review-placeholder-badge">Placeholder — pending verified review text</div>
+        </div>
+        <div class="review-card">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>"Placeholder review content — actual guest reviews to be added here from verified Google Business feedback."</p>
+          <div class="review-name">Guest Review</div>
+          <div class="review-placeholder-badge">Placeholder — pending verified review text</div>
+        </div>
+      </div>
+
+      <div class="reviews-cta">
+        <a href="https://www.google.com/maps/search/?api=1&query=The+Girl+Bar+17-T+Block+T+Gulberg+2+Lahore+54660+Pakistan" target="_blank" rel="noopener" class="btn btn-outline">View More Reviews</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INSTAGRAM ============ -->
+  <section class="section-pad center">
+    <div class="container">
+      <p class="eyebrow">Social</p>
+      <h2 class="section-heading">Follow <em>The Girl Bar</em></h2>
+      <p class="insta-handle">@thegirlbarofficial</p>
+
+      <div class="insta-grid">
+        <a class="insta-item" href="https://www.instagram.com/thegirlbarofficial" target="_blank" rel="noopener" aria-label="View on Instagram">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1595475884562-073c30d45670?auto=format&fit=crop&w=400&q=80" alt="Editorial beauty image styled for Instagram" onerror="this.parentElement.classList.add('img-fallback')">
+        </a>
+        <a class="insta-item" href="https://www.instagram.com/thegirlbarofficial" target="_blank" rel="noopener" aria-label="View on Instagram">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=400&q=80" alt="Editorial beauty image styled for Instagram" onerror="this.parentElement.classList.add('img-fallback')">
+        </a>
+        <a class="insta-item" href="https://www.instagram.com/thegirlbarofficial" target="_blank" rel="noopener" aria-label="View on Instagram">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=400&q=80" alt="Editorial styling image styled for Instagram" onerror="this.parentElement.classList.add('img-fallback')">
+        </a>
+        <a class="insta-item" href="https://www.instagram.com/thegirlbarofficial" target="_blank" rel="noopener" aria-label="View on Instagram">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=400&q=80" alt="Editorial self-care image styled for Instagram" onerror="this.parentElement.classList.add('img-fallback')">
+        </a>
+        <a class="insta-item" href="https://www.instagram.com/thegirlbarofficial" target="_blank" rel="noopener" aria-label="View on Instagram">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1571875257727-256c39da42af?auto=format&fit=crop&w=400&q=80" alt="Editorial lifestyle image styled for Instagram" onerror="this.parentElement.classList.add('img-fallback')">
+        </a>
+        <a class="insta-item" href="https://www.instagram.com/thegirlbarofficial" target="_blank" rel="noopener" aria-label="View on Instagram">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1512207736890-6ffed4b3f3e6?auto=format&fit=crop&w=400&q=80" alt="Editorial beauty detail image styled for Instagram" onerror="this.parentElement.classList.add('img-fallback')">
+        </a>
+      </div>
+
+      <div style="margin-top:44px;">
+        <a href="https://www.instagram.com/thegirlbarofficial" target="_blank" rel="noopener" class="btn btn-primary">
+          Follow on Instagram
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <p style="margin-top:20px; font-size:.78rem; color:var(--gray-warm); font-style:italic;">Editorial imagery shown above — connect a live Instagram feed integration to display real posts.</p>
+    </div>
+  </section>
+
+  <!-- ============ APPOINTMENT CTA ============ -->
+  <section class="appointment-cta" id="appointment">
+    <div class="container">
+      <p class="eyebrow center">Book Your Visit</p>
+      <h2 class="section-heading center">Ready For Your<br>Next <em>Experience?</em></h2>
+      <p class="center">Plan your visit and experience The Girl Bar in Gulberg 2, Lahore.</p>
+      <div class="appointment-actions">
+        <a href="tel:03019222205" class="btn btn-primary">
+          <i data-lucide="phone" style="width:16px;height:16px;"></i>
+          Call 03019222205
+        </a>
+        <a href="#visit" class="btn btn-outline">Book an Appointment</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT / VISIT US ============ -->
+  <section class="section-pad" id="visit" style="background:var(--black-soft);">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <p class="eyebrow">Get In Touch</p>
+        <h2 class="section-heading">Visit <em>The Girl Bar</em></h2>
+
+        <div class="contact-info-list">
+          <div class="contact-info-item">
+            <div class="icon-wrap"><i data-lucide="map-pin"></i></div>
+            <div>
+              <h4>Address</h4>
+              <p>17-T, Block T Gulberg 2, Lahore, 54660, Pakistan</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="icon-wrap"><i data-lucide="phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:03019222205">0301 9222205</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="icon-wrap"><i data-lucide="instagram"></i></div>
+            <div>
+              <h4>Instagram</h4>
+              <a href="https://www.instagram.com/thegirlbarofficial" target="_blank" rel="noopener">@thegirlbarofficial</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="icon-wrap"><i data-lucide="calendar-clock"></i></div>
+            <div>
+              <h4>Appointments</h4>
+              <p>Appointments required / recommended — please call ahead to book your visit.</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="icon-wrap"><i data-lucide="credit-card"></i></div>
+            <div>
+              <h4>Payments Accepted</h4>
+              <p>Debit cards, credit cards and NFC mobile payments.</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="appointment-form" id="appointmentForm" novalidate>
+          <h3 style="font-family:var(--font-body); font-size:1rem; letter-spacing:.06em; text-transform:uppercase; color:var(--gold-champagne); margin-top:20px;">Request an Appointment</h3>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="fname">Name</label>
+              <input type="text" id="fname" name="name" required autocomplete="name">
+            </div>
+            <div class="form-field">
+              <label for="fphone">Phone</label>
+              <input type="tel" id="fphone" name="phone" required autocomplete="tel">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="fdate">Preferred Date</label>
+              <input type="date" id="fdate" name="date" required>
+            </div>
+            <div class="form-field">
+              <label for="ftime">Preferred Time</label>
+              <input type="time" id="ftime" name="time" required>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" name="message" placeholder="Tell us a little about what you're looking for..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Submit Request</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="form-note">This form does not send automatically yet — no booking backend is connected. For confirmed bookings, please call 03019222205 directly.</p>
+        </form>
+      </div>
+
+      <div class="reveal">
+        <div class="map-frame">
+          <div class="map-fallback">
+            <i data-lucide="map" style="width:40px;height:40px;color:var(--gold-champagne);"></i>
+            <h3 style="font-family:var(--font-display); font-size:1.3rem;">17-T, Block T Gulberg 2</h3>
+            <p>Lahore, 54660, Pakistan</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=17-T%2C+Block+T+Gulberg+2%2C+Lahore%2C+54660%2C+Pakistan" target="_blank" rel="noopener" class="btn btn-outline">
+              <i data-lucide="navigation" style="width:15px;height:15px;"></i>
+              Get Directions
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div>
+      <div class="footer-logo">THE GIRL<span>.</span>BAR</div>
+      <p class="footer-tagline">Where Beauty Meets Confidence.</p>
+      <a href="https://www.instagram.com/thegirlbarofficial" target="_blank" rel="noopener" class="footer-social" aria-label="The Girl Bar on Instagram">
+        <i data-lucide="instagram"></i>
+      </a>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:03019222205">0301 9222205</a></li>
+        <li><p>17-T, Block T Gulberg 2, Lahore, 54660, Pakistan</p></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-divider"></div>
+  <div class="container footer-bottom">
+    <span>© 2026 The Girl Bar. All Rights Reserved.</span>
+    <span>Designed as a premium digital experience.</span>
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   THE GIRL BAR — Site interactions
+   Vanilla JS, no build step. Respects prefers-reduced-motion.
+   ========================================================= */
+(function () {
+  'use strict';
+
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- Lucide icons ---------- */
+  function initIcons() {
+    if (window.lucide) { window.lucide.createIcons(); }
+    else { setTimeout(initIcons, 150); }
+  }
+  initIcons();
+
+  /* ---------- Preloader ---------- */
+  window.addEventListener('load', function () {
+    var pre = document.getElementById('preloader');
+    if (!pre) return;
+    var delay = reducedMotion ? 100 : 900;
+    setTimeout(function () {
+      pre.classList.add('hide');
+      document.body.style.overflow = '';
+    }, delay);
+  });
+
+  /* ---------- Sticky nav ---------- */
+  var navbar = document.getElementById('navbar');
+  function onScroll() {
+    if (window.scrollY > 40) { navbar.classList.add('scrolled'); }
+    else { navbar.classList.remove('scrolled'); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- Mobile menu ---------- */
+  var hamburger = document.getElementById('hamburger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  function closeMenu() {
+    mobileMenu.classList.remove('open');
+    hamburger.classList.remove('active');
+    hamburger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+  function toggleMenu() {
+    var isOpen = mobileMenu.classList.toggle('open');
+    hamburger.classList.toggle('active', isOpen);
+    hamburger.setAttribute('aria-expanded', String(isOpen));
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  }
+  if (hamburger) {
+    hamburger.addEventListener('click', toggleMenu);
+    mobileMenu.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', closeMenu);
+    });
+  }
+
+  /* ---------- Scroll reveal ---------- */
+  var revealEls = document.querySelectorAll('.reveal, .reveal-scale');
+  if ('IntersectionObserver' in window && !reducedMotion) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+  }
+
+  /* ---------- Animated counters ---------- */
+  var counters = document.querySelectorAll('[data-count]');
+  function animateCounter(el) {
+    var target = parseFloat(el.getAttribute('data-count'));
+    var suffix = el.getAttribute('data-suffix') || '';
+    var isDecimal = String(target).indexOf('.') !== -1;
+    if (reducedMotion) {
+      el.textContent = target + suffix;
+      return;
+    }
+    var duration = 1400;
+    var start = null;
+    function step(ts) {
+      if (!start) start = ts;
+      var progress = Math.min((ts - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - progress, 3);
+      var value = target * eased;
+      el.textContent = (isDecimal ? value.toFixed(1) : Math.round(value)) + suffix;
+      if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if ('IntersectionObserver' in window) {
+    var cIo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          animateCounter(entry.target);
+          cIo.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.6 });
+    counters.forEach(function (el) { cIo.observe(el); });
+  }
+
+  /* ---------- Subtle parallax on experience section ---------- */
+  var parallaxImg = document.querySelector('[data-parallax]');
+  if (parallaxImg && !reducedMotion) {
+    window.addEventListener('scroll', function () {
+      var rect = parallaxImg.parentElement.getBoundingClientRect();
+      var offset = rect.top * 0.12;
+      parallaxImg.style.transform = 'translateY(' + offset + 'px) scale(1.1)';
+    }, { passive: true });
+  }
+
+  /* ---------- Lightbox gallery ---------- */
+  var galleryItems = Array.prototype.slice.call(document.querySelectorAll('.gallery-item'));
+  var lightbox = document.getElementById('lightbox');
+  var lightboxImg = document.getElementById('lightboxImg');
+  var lightboxCaption = document.getElementById('lightboxCaption');
+  var currentIndex = 0;
+
+  function openLightbox(index) {
+    currentIndex = index;
+    updateLightbox();
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function updateLightbox() {
+    var item = galleryItems[currentIndex];
+    var img = item.querySelector('img');
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt;
+    lightboxCaption.textContent = item.getAttribute('data-caption') || '';
+  }
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function nextImage(dir) {
+    currentIndex = (currentIndex + dir + galleryItems.length) % galleryItems.length;
+    updateLightbox();
+  }
+
+  galleryItems.forEach(function (item, index) {
+    item.addEventListener('click', function () { openLightbox(index); });
+    item.setAttribute('tabindex', '0');
+    item.setAttribute('role', 'button');
+    item.setAttribute('aria-label', 'View ' + (item.getAttribute('data-caption') || 'image') + ' in full screen');
+    item.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(index); }
+    });
+  });
+
+  var lbClose = document.getElementById('lightboxClose');
+  var lbPrev = document.getElementById('lightboxPrev');
+  var lbNext = document.getElementById('lightboxNext');
+  if (lbClose) lbClose.addEventListener('click', closeLightbox);
+  if (lbPrev) lbPrev.addEventListener('click', function () { nextImage(-1); });
+  if (lbNext) lbNext.addEventListener('click', function () { nextImage(1); });
+  lightbox.addEventListener('click', function (e) { if (e.target === lightbox) closeLightbox(); });
+
+  document.addEventListener('keydown', function (e) {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowRight') nextImage(1);
+    if (e.key === 'ArrowLeft') nextImage(-1);
+  });
+
+  /* Swipe support for lightbox on mobile */
+  (function () {
+    var touchStartX = 0;
+    lightbox.addEventListener('touchstart', function (e) { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+    lightbox.addEventListener('touchend', function (e) {
+      var diff = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(diff) > 50) { nextImage(diff > 0 ? -1 : 1); }
+    }, { passive: true });
+  })();
+
+  /* ---------- Appointment form (no backend — inquiry only) ---------- */
+  var form = document.getElementById('appointmentForm');
+  var formStatus = document.getElementById('formStatus');
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+      formStatus.textContent = 'Thanks — please call 0301 9222205 to confirm this request, as online submissions are not yet connected to booking.';
+    });
+  }
+
+  /* ---------- Custom cursor (desktop, fine pointer only) ---------- */
+  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    var dot = document.querySelector('.cursor-dot');
+    var ring = document.querySelector('.cursor-ring');
+    var ringX = 0, ringY = 0;
+    if (dot && ring) {
+      window.addEventListener('mousemove', function (e) {
+        dot.style.left = e.clientX + 'px';
+        dot.style.top = e.clientY + 'px';
+        ringX = e.clientX; ringY = e.clientY;
+      });
+      function animateRing() {
+        ring.style.left = ringX + 'px';
+        ring.style.top = ringY + 'px';
+        requestAnimationFrame(animateRing);
+      }
+      animateRing();
+      document.querySelectorAll('a, button, .gallery-item, .service-card').forEach(function (el) {
+        el.addEventListener('mouseenter', function () { ring.classList.add('hovered'); });
+        el.addEventListener('mouseleave', function () { ring.classList.remove('hovered'); });
+      });
+    }
+  }
+
+})();
+
+</script>
+</body>
+</html>
